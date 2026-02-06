@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>TODO MATRIX</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- Cột trái: Info -->
+    <aside class="info">
+        <img src="trieu.jpg" alt="Avatar">
+        <h2>Hoàng Minh Triệu</h2>
+        <p>MSSV: 181A010175</p>
+    </aside>
+
+    <!-- Cột phải: Task Board -->
+    <main class="board">
+        <div class="add-task">
+            <input type="text" id="taskName" placeholder="Tên công việc">
+            <select id="priority">
+                <option value="1">1 - Quan trọng & Khẩn cấp</option>
+                <option value="2">2 - Quan trọng - Không khẩn cấp</option>
+                <option value="3">3 - Không quan trọng - Khẩn cấp</option>
+                <option value="4">4 - Không quan trọng - Không khẩn cấp</option>
+            </select>
+            <button onclick="addTask()">Thêm</button>
+        </div>
+
+        <div class="matrix">
+            <div class="box" id="p1"><h3>Quan trọng & Khẩn cấp</h3></div>
+            <div class="box" id="p2"><h3>Quan trọng - Không khẩn cấp</h3></div>
+            <div class="box" id="p3"><h3>Không quan trọng - Khẩn cấp</h3></div>
+            <div class="box" id="p4"><h3>Không quan trọng - Không khẩn cấp</h3></div>
+        </div>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

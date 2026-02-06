@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Cột Info */
+.info {
+    width: 25%;
+    background: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+.info img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* avatar tròn */
+    object-fit: cover;
+}
+
+/* Cột Board */
+.board {
+    width: 75%;
+    padding: 20px;
+}
+
+.add-task {
+    margin-bottom: 20px;
+}
+
+.add-task input,
+.add-task select {
+    padding: 6px;
+}
+
+.matrix {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.box {
+    background: #ffffff;
+    padding: 10px;
+    min-height: 150px;
+}
+
+.task {
+    margin: 5px 0;
+}
+
+/* Responsive: mobile chuyển thành 1 cột */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .info, .board {
+        width: 100%;
+    }
+
+    .matrix {
+        grid-template-columns: 1fr;
+    }
+}
